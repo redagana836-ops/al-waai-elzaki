@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix الوعي الذكي — الذكاء الاصطناعي بين المعرفة والمسؤولية",
+  "description": "منصة أكاديمية توعوية متكاملة لتعليم الطلاب والباحثين والمستخدمين كيفية استخدام الذكاء الاصطناعي بأمان ومسؤولية وأخلاق عبر ستة قطاعات رئيسية ورحلة تعليمية تفاعلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

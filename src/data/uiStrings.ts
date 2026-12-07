@@ -1,0 +1,147 @@
+export const UI_STRINGS = {
+  brandName: {
+    ar: 'الوعي الذكي',
+    en: 'Smart Awareness',
+  },
+  brandSubtitle: {
+    ar: 'الذكاء الاصطناعي بين المعرفة والمسؤولية',
+    en: 'Artificial Intelligence Between Knowledge and Responsibility',
+  },
+  nav: {
+    home: { ar: 'الرئيسية', en: 'Home' },
+    sectors: { ar: 'القطاعات', en: 'Sectors' },
+    smartScale: { ar: 'الميزان الذكي', en: 'Smart Scale' },
+    journey: { ar: 'الرحلة التعليمية', en: 'AI Journey' },
+    search: { ar: 'البحث', en: 'Search' },
+    reports: { ar: 'الوثائق الدولية', en: 'Global Docs' },
+    library: { ar: 'المكتبة والوسائط', en: 'Library' },
+    quiz: { ar: 'الاختبار التفاعلي', en: 'Ethics Quiz' },
+    chatbot: { ar: 'الشات بوت', en: 'Chatbot' },
+    about: { ar: 'من نحن', en: 'About' },
+    contact: { ar: 'تواصل معنا', en: 'Contact' },
+    support: { ar: 'الدعم الفني', en: 'Technical Support' },
+    login: { ar: 'تسجيل الدخول', en: 'Sign In' },
+    signup: { ar: 'حساب جديد', en: 'Sign Up' },
+    allPages: { ar: 'خريطة المنصة', en: 'All Pages' },
+  },
+  hero: {
+    headline: {
+      ar: 'اختَر قطاعك... واعرف كيف تستخدم الذكاء الاصطناعي بأمان',
+      en: 'Choose Your Sector... Learn How to Use AI Safely',
+    },
+    intro: {
+      ar: 'منصة توعوية أكاديمية عملية تساعد الطلاب والباحثين والمستخدمين على فهم مخاطر الذكاء الاصطناعي وضوابط استخدامه قبل نشر المعلومات أو تسليم الأعمال.',
+      en: 'A practical academic awareness platform helping students, researchers, and everyday users understand AI risks and responsible safeguards before publishing content or submitting work.',
+    },
+    ctaSectors: {
+      ar: 'ابدأ من القطاعات',
+      en: 'Start with Sectors',
+    },
+    ctaChatbot: {
+      ar: 'اسأل الشات بوت',
+      en: 'Ask the Chatbot',
+    },
+    quickSearchPlaceholder: {
+      ar: 'ابحث في القطاعات والمخاطر والضوابط (مثل: التزييف العميق، الخصوصية، المراجع)...',
+      en: 'Search across sectors, risks, and controls (e.g., deepfake, privacy, citations)...',
+    },
+  },
+  common: {
+    readMore: { ar: 'استكشف القطاع', en: 'Explore Sector' },
+    watchVideo: { ar: 'شاهد الفيديو التوعوي', en: 'Watch Awareness Video' },
+    copyText: { ar: 'نسخ النص', en: 'Copy Transcript' },
+    copied: { ar: 'تم النسخ بنجاح', en: 'Copied to clipboard' },
+    close: { ar: 'إغلاق', en: 'Close' },
+    previous: { ar: 'السابق', en: 'Previous' },
+    next: { ar: 'التالي', en: 'Next' },
+    backToSectors: { ar: 'العودة إلى القطاعات الستة', en: 'Back to All Six Sectors' },
+    printPdf: { ar: 'تصدير / طباعة PDF', en: 'Export / Print PDF' },
+    downloadPdf: { ar: 'تحميل PDF', en: 'Download PDF' },
+    printPage: { ar: 'طباعة', en: 'Print' },
+    generatingPdf: { ar: 'جاري تجهيز PDF...', en: 'Generating PDF...' },
+    pdfDownloaded: { ar: 'تم تحميل ملف PDF بنجاح', en: 'PDF downloaded successfully' },
+    pdfExportError: { ar: 'تعذر إنشاء ملف PDF، جرب مرة أخرى', en: 'Could not generate PDF, please try again' },
+    printFallbackNotice: {
+      ar: 'نافذة المعاينة تمنع الطباعة المباشرة؛ تم تحميل ملف PDF لطباعته بسهولة.',
+      en: 'Embedded preview blocks direct print; PDF downloaded so you can print it easily.',
+    },
+    share: { ar: 'مشاركة الصفحة', en: 'Share Page' },
+    shareCopied: { ar: 'تم نسخ رابط الصفحة للمشاركة', en: 'Page link copied for sharing' },
+    openSource: { ar: 'فتح المصدر الرسمي', en: 'Open Official Source' },
+    beginner: { ar: 'مبتدئ', en: 'Beginner' },
+    intermediate: { ar: 'متوسط', en: 'Intermediate' },
+    advanced: { ar: 'متقدم', en: 'Advanced' },
+    riskLabel: { ar: 'مخاطر', en: 'Risks' },
+    controlLabel: { ar: 'ضوابط', en: 'Controls' },
+    exampleLabel: { ar: 'أمثلة', en: 'Examples' },
+    documentedTag: { ar: 'واقعة موثقة', en: 'Documented Case' },
+    illustrativeTag: { ar: 'مثال توضيحي افتراضي', en: 'Illustrative Scenario' },
+  },
+  home: {
+    introVideoTitle: {
+      ar: 'الفيديو التعريفي بالمنصة: كيف نجمع بين الاستفادة والمسؤولية؟',
+      en: 'Platform Introduction: Balancing AI Utility with Responsibility',
+    },
+    introVideoSubtitle: {
+      ar: 'عرض تفاعلي مدته 45 ثانية يوضح فكرة منصة «الوعي الذكي» — يعمل بالصوت الطبيعي والمشاهد المتزامنة.',
+      en: 'A 45-second interactive explainer introducing Smart Awareness — plays with natural voiceover and synced visual scenes.',
+    },
+    statsHeading: {
+      ar: 'مؤشرات من محتوى المنصة الموثق',
+      en: 'Metrics Derived Directly from Platform Content',
+    },
+    sectorsHeading: {
+      ar: 'القطاعات الستة الرئيسية',
+      en: 'The Six Core Sectors',
+    },
+    sectorsDesc: {
+      ar: 'اختر القطاع الذي يخص دراستك أو عملك للاطلاع على الدور والمخاطر والضوابط التطبيقية ودراسات الحالة والمصادر الموثوقة.',
+      en: 'Select the sector relevant to your study or profession to review AI roles, risks, practical controls, documented case studies, and verified sources.',
+    },
+    feedbackHeading: {
+      ar: 'التفاعل والملاحظات الأكاديمية',
+      en: 'Visitor Interaction & Feedback Wall',
+    },
+    feedbackDesc: {
+      ar: 'نرحب بملاحظات الطلاب والباحثين والأساتذة حول محتوى المنصة لتطويرها باستمرار. تُعرض الملاحظات المرسلة خلال الجلسة الحالية بشفافية دون أي شهادات مختلقة.',
+      en: 'We welcome feedback from students, researchers, and instructors. Notes submitted during the active session appear here transparently with zero fabricated testimonials.',
+    },
+    faqHeading: {
+      ar: 'الأسئلة الشائعة حول المنصة',
+      en: 'Frequently Asked Questions',
+    },
+  },
+  search: {
+    title: { ar: 'البحث العادي والمتقدم في محتوى المنصة', en: 'Standard & Advanced Platform Search' },
+    subtitle: {
+      ar: 'ابحث بدقة في جميع المخاطر والضوابط والأمثلة الموثقة والتوضيحية عبر القطاعات الستة.',
+      en: 'Search precisely across all risks, controls, documented cases, and illustrative examples across all six sectors.',
+    },
+    sectorFilter: { ar: 'القطاع', en: 'Sector' },
+    typeFilter: { ar: 'نوع المحتوى', en: 'Content Type' },
+    difficultyFilter: { ar: 'مستوى الصعوبة', en: 'Difficulty Level' },
+    keywordLabel: { ar: 'الكلمات المفتاحية', en: 'Keywords' },
+    questionTopicLabel: { ar: 'السؤال أو الموضوع', en: 'Question or Topic' },
+    all: { ar: 'الكل', en: 'All' },
+    resultsCount: { ar: 'عدد النتائج المطابقة', en: 'Matching Results' },
+    noResults: { ar: 'لا توجد نتائج، جرب كلمة أخرى', en: 'No results found, try another keyword' },
+    openPage: { ar: 'الانتقال إلى المحتوى', en: 'Open Related Section' },
+  },
+  footer: {
+    about: {
+      ar: 'مشروع أكاديمي توعوي غير ربحي يهدف إلى تمكين الطلاب والباحثين والمستخدمين من توظيف أدوات الذكاء الاصطناعي بوعي وأمان ونزاهة علمية.',
+      en: 'A non-profit academic awareness project empowering students, researchers, and everyday users to employ AI tools safely, ethically, and with academic integrity.',
+    },
+    quickLinks: { ar: 'روابط سريعة', en: 'Quick Links' },
+    academicLinks: { ar: 'الأقسام التفاعلية', en: 'Interactive Modules' },
+    channelsTitle: { ar: 'تواصل معنا', en: 'Contact Us' },
+    channelsNote: {
+      ar: 'البريد الأكاديمي متاح مباشرة. روابط شبكات التواصل الاجتماعي (Facebook وInstagram وWhatsApp وYouTube وLinkedIn وTikTok) تُضاف هنا فور اعتماد الحسابات الرسمية للمشروع التزامًا بعدم وضع روابط غير حقيقية.',
+      en: 'Academic email is active directly. Social media links (Facebook, Instagram, WhatsApp, YouTube, LinkedIn, TikTok) will appear here once official institutional handles are published.',
+    },
+    copyright: {
+      ar: '© 2026 مشروع الوعي الذكي — مشروع تخرج أكاديمي توعوي. جميع المصادر المذكورة منسوبة لجهاتها الرسمية.',
+      en: '© 2026 Smart Awareness Project — Academic Awareness Initiative. All cited sources belong to their official institutions.',
+    },
+  },
+} as const;
